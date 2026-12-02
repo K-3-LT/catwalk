@@ -1606,23 +1606,6 @@
       "capabilities": { "vision": true, "audio": false }
     },
     {
-      "id": "doubao-seed-2-0-lite-260215",
-      "name": "Doubao Seed 2.0 Lite 260215",
-      "pricing": { "input": 0.09041, "output": 0.54246, "cache_hit": 0.01808 },
-      "context_window": 256000,
-      "default_max_tokens": 128000,
-      "reasoning": {
-        "thinking": "toggleable",
-        "effort_levels": [
-          { "value": "low", "display": "Low" },
-          { "value": "medium", "display": "Medium" },
-          { "value": "high", "display": "High" }
-        ],
-        "default_effort_level": "medium"
-      },
-      "capabilities": { "vision": true, "audio": false }
-    },
-    {
       "id": "doubao-seed-2-0-lite-260428",
       "name": "Doubao Seed 2.0 Lite 260428",
       "pricing": { "input": 0.09041, "output": 0.54246, "cache_hit": 0.01808 },
@@ -1870,32 +1853,6 @@
       "context_window": 1048576,
       "default_max_tokens": 65536,
       "reasoning": { "thinking": "never" },
-      "capabilities": { "vision": true, "audio": false }
-    },
-    {
-      "id": "gemini-2.5-flash-search",
-      "name": "Gemini 2.5 Flash Search",
-      "pricing": { "input": 0.3, "output": 2.499, "cache_hit": 0.03 },
-      "context_window": 1048576,
-      "default_max_tokens": 65536,
-      "reasoning": { "thinking": "never" },
-      "capabilities": { "vision": true, "audio": false }
-    },
-    {
-      "id": "gemini-2.5-pro",
-      "name": "Gemini 2.5 Pro",
-      "pricing": { "input": 1.25, "output": 10, "cache_hit": 0.125 },
-      "context_window": 1048576,
-      "default_max_tokens": 65536,
-      "reasoning": {
-        "thinking": "toggleable",
-        "effort_levels": [
-          { "value": "low", "display": "Low" },
-          { "value": "medium", "display": "Medium" },
-          { "value": "high", "display": "High" }
-        ],
-        "default_effort_level": "medium"
-      },
       "capabilities": { "vision": true, "audio": false }
     },
     {
